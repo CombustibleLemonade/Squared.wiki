@@ -1,4 +1,5 @@
-#Menu class
+#Menu
+found at Scripts/menu.gd
 
 ##member functions
 
