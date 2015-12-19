@@ -1,5 +1,5 @@
 #Menu
-found at Scripts/menu.gd
+@Scripts/menu.gd
 
 ##member functions
 
