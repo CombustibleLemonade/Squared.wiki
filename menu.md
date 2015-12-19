@@ -1,4 +1,4 @@
-#Menu
+#menu
 @Scripts/menu.gd
 
 ##member functions
