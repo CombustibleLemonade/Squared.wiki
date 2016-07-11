@@ -1,0 +1,1 @@
+A leaderboard is kept in "user://Leaderboards/leaderboards.save". This file is updated every time a new score is saved. The contents of the file are a hash-table containing the configuration of the game as key, and the replay as value.
